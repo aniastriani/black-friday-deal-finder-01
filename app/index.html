@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayFinds — Black Friday Deal Finder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Black Friday &middot; 27 Nov 2026 &middot; Cyber Monday 30 Nov</p>
+    <h1>FridayFinds</h1>
+    <p class="tagline">Real Black Friday deals, checked today &mdash; with an honest verdict on each one.</p>
+    <p class="checked">Every price on this page was checked on <strong>27 Nov 2026</strong> at the store named, or in a deals source that names the store. Prices move during Black Friday: check again at checkout.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="list-view">
+    <form class="toolbar" id="filters" onsubmit="return false">
+      <label class="field grow">Search
+        <input id="q" type="search" placeholder="Try &ldquo;airpods&rdquo;, &ldquo;tv&rdquo; or &ldquo;lego&rdquo;" autocomplete="off">
+      </label>
+      <label class="field">Category
+        <select id="category"></select>
+      </label>
+      <label class="field">Store
+        <select id="store"></select>
+      </label>
+      <label class="field">At least
+        <select id="minoff">
+          <option value="0">Any discount</option>
+          <option value="20">20% off</option>
+          <option value="40">40% off</option>
+          <option value="50">50% off</option>
+        </select>
+      </label>
+      <label class="field">Sort by
+        <select id="sort">
+          <option value="best">Best deals first</option>
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest saving</option>
+          <option value="price">Lowest price</option>
+        </select>
+      </label>
+      <button class="btn btn-ghost" type="button" id="clear">Clear</button>
+    </form>
+    <p id="stats" class="stats" aria-live="polite"></p>
+    <p id="empty" class="empty" hidden></p>
+    <div id="grid" class="grid"></div>
+    <section class="how">
+      <h2>How to read a verdict</h2>
+      <ul>
+        <li><span class="signal signal-newlow">NEW LOW</span> — the lowest price the sources have ever recorded for it.</li>
+        <li><span class="signal signal-strong">STRONG DEAL</span> — a deep cut, 40% or more off a real usual price.</li>
+        <li><span class="signal signal-good">GOOD DEAL</span> — a solid saving, 20 to 39% off.</li>
+        <li><span class="signal signal-modest">MODEST DEAL</span> — a real cut, but a small one.</li>
+        <li><span class="signal signal-weak">WEAK — SKIP</span> — under 10% off. The finder lists it so you know not to buy it.</li>
+      </ul>
+      <p>A percentage alone never makes a deal: the verdict weighs the usual price, the price history and what the source actually showed. A &ldquo;was&rdquo; price the store never charged is not a saving.</p>
+    </section>
+  </section>
+  <div id="view" hidden></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>FridayFinds is an independent deal finder built for make.fun&rsquo;s Black Friday bounty. It is not affiliated with Amazon, Best Buy, Walmart, Target or any brand named here.</p>
+    <p>Sources for the prices: each store&rsquo;s own product page or Black Friday release, Walmart&rsquo;s Black Friday Top 100, and 9to5Toys&rsquo; Black Friday coverage (20&ndash;23 Nov 2026). Every deal names its source on its card. Store links go to the product at the store, or to the store&rsquo;s search for that exact product.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
